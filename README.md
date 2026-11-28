@@ -1,7 +1,8 @@
 # AfterLaunch skills
 
-Free skills for your AI agent, one folder each under `skills/`, added one at
-a time and only once they have earned it. Each is a markdown file an agent
+Free skills for your AI agent from AfterLaunch, the growth agent for AI
+visibility and SEO. One folder each under `skills/`, added one at a time and
+only once they have earned it. Each is a markdown file an agent
 follows, with an optional script for the parts a model cannot do honestly.
 MIT.
 
