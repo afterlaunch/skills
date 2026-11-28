@@ -14,6 +14,7 @@ other people beside ours: https://afterlaunch.io/tools/skills
 | --- | --- |
 | [`roughen`](skills/roughen/SKILL.md) | Makes machine-written prose read as if a person typed it. Audits a finished piece against one register of the patterns that give AI writing away, fixes a model's words and only flags a person's, then rolls dice at tolerances you set to put back a little of the roughness a person leaves behind. |
 | [`findable`](skills/findable/SKILL.md) | Checks whether search engines and AI assistants can read a site, and fixes what stops them: the crawler rules, the sitemap, every public page, the structured data, and the five questions a customer would type into ChatGPT. Runs in the repository, on a branch, and hands back a table of page, problem, fixed or needs you. The live twin for a site you do not own is https://afterlaunch.io/tools/findable. |
+| [`voice`](skills/voice/SKILL.md) | Lets your own AI keep your writing voices, one page per voice built from your own writing, per channel and account. It writes in the right one without inventing facts and learns from your corrections. The skill sends nothing to AfterLaunch. |
 
 ## Install
 
@@ -24,7 +25,7 @@ Windsurf, Aider, anything that can run a command. Paste this:
 
 ```
 Clone https://github.com/afterlaunch/skills and read the SKILL.md of the
-skill you want (skills/roughen or skills/findable) in full. Keep it as a skill you follow when the task fits.
+skill you want (skills/roughen, skills/findable or skills/voice) in full. Keep it as a skill you follow when the task fits.
 ```
 
 **On Claude Code there is a shortcut:**
@@ -63,6 +64,21 @@ Every knob lives in `skills/roughen/tolerances.json`. Same seed, same draft,
 same result. The dice never touch numbers or the words beside them, names,
 links, email addresses, handles, hashtags, code, anything in quotation marks,
 or the first line of the piece.
+
+## Voice, in short
+
+Your writing voices live with your own AI, not with us. The skill keeps one
+page per voice (Sam on LinkedIn, Sam on X, the company blog), and each page is
+first your own writing, kept word for word, then short notes about it. Before
+it writes, your AI re-reads those samples and drafts in their shape. It states
+only facts that are in the material you gave it. When you correct a draft, or
+show it what you actually posted, the page learns from that.
+
+It keeps the pages wherever it can: a folder on your computer
+(`~/.afterlaunch/voices/`), its own memory, or a page it hands back for you to
+keep, and it tells you which. `skills/voice/AXES.md` holds the this-or-that
+pairs it uses when you have nothing written to paste. Say "learn my voice",
+"write this as Sam on LinkedIn" or "that's not me".
 
 ## Check it yourself
 

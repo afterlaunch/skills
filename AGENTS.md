@@ -26,3 +26,15 @@ before they had heard of the product, with the page that answers each. Work
 on a branch called findable-fixes, in small commits, and hand back a table of
 page, problem, fixed or needs you. Do not push. No script; everything is
 instructions.
+
+## voice
+
+`skills/voice/SKILL.md` keeps a person's writing voices, one markdown page per
+voice (per channel and account), in `~/.afterlaunch/voices/` with an
+`INDEX.md` when it can write files, otherwise in its own memory, otherwise
+handed back to the person. Each page holds their own writing verbatim first
+and notes about it after. Re-read every sample before writing, state only
+facts that are in the material, let their samples decide spelling and
+punctuation, and turn each correction into a rule (twelve at most per voice).
+`skills/voice/AXES.md` holds the axes for the this-or-that pairs. No script.
+Nothing goes back to AfterLaunch.
