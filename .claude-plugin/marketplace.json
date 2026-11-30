@@ -9,7 +9,7 @@
     {
       "name": "afterlaunch-skills",
       "source": "./",
-      "description": "Every skill in this repository, one folder each under skills/. Today: roughen, findable and voice."
+      "description": "Every skill in this repository, one folder each under skills/. Today: roughen, findable, voice and draft."
     }
   ]
 }

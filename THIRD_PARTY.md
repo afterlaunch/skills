@@ -1,7 +1,7 @@
 # Third-party material
 
-Two public MIT skills contributed to this one. Their notices are reproduced
-here as their licences ask.
+Two public MIT skills contributed to the skills here. Their notices are
+reproduced here as their licences ask.
 
 ## blader/humanizer
 
@@ -47,6 +47,13 @@ The invisible-character pass in `skills/roughen/scripts/roughen.py` (zero-width
 characters deleted, disguised spaces made plain, URLs protected first) follows
 the first pass of its `li-human/humanize.py`. The code here is a
 reimplementation, not a copy, and the lexicon is this skill's own register.
+
+The LinkedIn rules in `skills/draft/SKILL.md` (the first line survives the
+fold and the second pays it off, short paragraphs with white space, one idea
+per post, the link in the first comment, and a closing question only when it
+is one only this post could ask) follow its `li-post/SKILL.md`. They are
+restated in this skill's own words, apart from that last phrase; its hook
+formulas, templates and voice files are not used.
 
 ```
 MIT License

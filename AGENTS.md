@@ -38,3 +38,16 @@ facts that are in the material, let their samples decide spelling and
 punctuation, and turn each correction into a rule (twelve at most per voice).
 `skills/voice/AXES.md` holds the axes for the this-or-that pairs. No script.
 Nothing goes back to AfterLaunch.
+
+## draft
+
+`skills/draft/SKILL.md` drafts a post or a reply for X, LinkedIn or a blog:
+one finished draft per channel asked for, from what the business is, the
+material behind the idea and the person's own writing (the `voice` skill's
+page when there is one). First person only for what the person actually did,
+found or said; every number with its source; a missing detail left as
+`{{ask: ...}}` and asked. After the draft exists, audit it against the
+checklist in the skill and report flags with one suggested fix each; never
+rewrite on the strength of a flag. `FORMATS.md`, `HOOKS.md` and `STYLE.md`
+beside it are optional examples and craft notes. No script. Never post,
+schedule, message or sign in to any account.
