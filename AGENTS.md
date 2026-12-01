@@ -22,10 +22,11 @@ order: the crawler rules in robots.txt, the sitemap, every public page (a
 unique title, a description, one h1, and main text in the HTML the server
 sends rather than after a script runs), the structured data on the home and
 pricing pages, and the five questions a customer would type into ChatGPT
-before they had heard of the product, with the page that answers each. Work
-on a branch called findable-fixes, in small commits, and hand back a table of
-page, problem, fixed or needs you. Do not push. No script; everything is
-instructions.
+before they had heard of the product, with the page that answers each.
+Change nothing until the person says yes: first hand back a table of page,
+problem, can fix here or needs you. On their yes, make a branch called
+findable-fixes and fix what you can on it, in small commits. Do not push. No
+script; everything is instructions.
 
 ## voice
 
